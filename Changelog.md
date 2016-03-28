@@ -8,6 +8,7 @@
 * Export/import of selections, import of levels
 * Sorting of entities by name/type in leveleditor. Right click on the title row to enable
 * Minimap component
+* Marquee selection in leveleditor. Dragging down to the right only selects completely contained items, dragging up/left anything that is touched by the selection box
 * Support for PhysX
 
 **Note: Changes older than 2016.2 are ignored here, check the commitlogs**
